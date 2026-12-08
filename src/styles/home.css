@@ -272,10 +272,15 @@ body.home-page {
   white-space: nowrap;
   transition:
     background 0.18s,
+    border-color 0.18s,
+    color 0.18s,
     transform 0.18s;
 }
 .home-page .home-button:hover {
   background: var(--home-ink);
+}
+.home-page .home-button:active {
+  transform: translateY(1px);
 }
 .home-page .home-button-outline {
   background: transparent;
@@ -283,7 +288,9 @@ body.home-page {
   color: var(--home-ink);
 }
 .home-page .home-button-outline:hover {
-  background: var(--home-paper);
+  background: var(--home-ink);
+  border-color: var(--home-ink);
+  color: var(--home-paper);
 }
 .home-hero-actions .home-button {
   padding: 12px 28px;

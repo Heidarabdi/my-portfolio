@@ -36,6 +36,7 @@
       "PHP"
     ],
     "Frameworks": [
+      "Next.js",
       "TanStack Start",
       "React",
       "Astro",
