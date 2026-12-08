@@ -11,13 +11,17 @@ import {
   Check,
   Plus,
 } from "lucide-astro";
-import { experience, endorsements, email } from "../../data/home";
+import { experience, buildNotes, email } from "../../data/home";
 import developer from "../../assets/home/developer.png";
-import research from "../../assets/home/research.png";
-import community from "../../assets/home/community.png";
+import mlStudy from "../../assets/home/ml-study.jpg";
 import workspace from "../../assets/home/workspace.jpg";
+import webStudy from "../../assets/home/web-study.jpg";
+import mobileAppStudy from "../../assets/home/mobile-app-study.jpg";
 import blogAI from "../../assets/home/blog-ai.jpg";
 import blogAccessibility from "../../assets/home/blog-accessibility.jpg";
+import spiLearn from "../../assets/projects/spi-learn.jpg";
+import ardayKaaliye from "../../assets/projects/arday-kaaliye.jpg";
+import xalsideSolutions from "../../assets/projects/xalside-solutions.jpg";
 import heroArrow from "../../assets/home/hero-arrow.svg?url";
 import helloRays from "../../assets/home/hello-rays.svg?url";
 import testimonialRays from "../../assets/home/testimonial-rays.svg?url";
@@ -26,24 +30,32 @@ import testimonialStar from "../../assets/home/testimonial-star.svg?url";
 const services = [
   {
     title: "Web Development",
-    image: community,
-    alt: "Responsive community portal interface study across desktop and mobile",
+    image: webStudy,
+    alt: "Web dashboard interface study on a laptop",
     featured: false,
   },
   {
     title: "ML Integration",
-    image: research,
-    alt: "Machine learning research dashboard interface study",
+    image: mlStudy,
+    alt: "Machine learning model dashboard interface study on a monitor",
     featured: true,
   },
   {
-    title: "IT & Systems",
-    image: workspace,
-    alt: "A team collaborating around laptops and devices",
+    title: "Mobile Development",
+    image: mobileAppStudy,
+    alt: "Mobile app interface study on a phone",
     featured: false,
   },
 ];
 const journalDisplay = {
+  "publishing-as-revisions": {
+    title: "Publishing as Revisions, Not Edits",
+    image: spiLearn,
+  },
+  "review-states-beat-chat-threads": {
+    title: "Review States Beat Chat Threads",
+    image: workspace,
+  },
   "ai-integration": {
     title: "Bridging AI Models and Modern Web Apps",
     image: blogAI,
@@ -51,10 +63,6 @@ const journalDisplay = {
   "web-accessibility": {
     title: "Building More Accessible Public Portals",
     image: blogAccessibility,
-  },
-  "it-support": {
-    title: "Supporting Technology Across a Campus",
-    image: workspace,
   },
 };
 const posts = (await getCollection("blog"))
@@ -68,22 +76,22 @@ const date = new Intl.DateTimeFormat("en-GB", {
 });
 const projectStudies = [
   {
-    image: research,
-    alt: "Research workspace interface study with model experiments and data visualizations",
-    id: "ml-integration-platform",
-    label: "ML Integration Platform",
+    image: spiLearn,
+    alt: "SPI Learn course catalogue as deployed",
+    id: "spi-learn",
+    label: "SPI Learn",
   },
   {
-    image: community,
-    alt: "Community portal interface study on responsive mobile screens",
-    id: "snwo-official-portal",
-    label: "SNWO Official Portal",
+    image: ardayKaaliye,
+    alt: "Arday Kaaliye learning platform as deployed",
+    id: "arday-kaaliye",
+    label: "Arday Kaaliye",
   },
   {
-    image: workspace,
-    alt: "A collaborative technology workspace representing campus IT support",
-    id: "campus-it-infrastructure",
-    label: "Campus IT Infrastructure",
+    image: xalsideSolutions,
+    alt: "Xalside Solutions website as deployed",
+    id: "xalside-solutions",
+    label: "Xalside Solutions",
   },
 ];
 ---
@@ -112,9 +120,9 @@ const projectStudies = [
     />
     <aside class="home-hero-proof">
       <Quote size={29} aria-hidden="true" /><blockquote>
-        His focus on accessibility ensured we could reach our entire audience
-        effectively.
-      </blockquote><p class="home-quote-author">Fadumo Ali / SNWO</p><div
+        Booking, payment and the video call belong in one product, so
+        Laxiriir Expert keeps them together.
+      </blockquote><p class="home-quote-author">Laxiriir Expert / In progress</p><div
         class="home-availability"
       >
         <strong>Available</strong><span>for new projects</span>
@@ -146,8 +154,7 @@ const projectStudies = [
   >
     <div class="home-section-header home-services-header">
       <h2 id="services-title">My <em>Services</em></h2><p>
-        Web experiences, practical intelligence, and the systems connecting
-        them.
+        Web products, mobile apps, and the models that make them useful.
       </p>
     </div>
     <div class="home-service-grid">
@@ -204,7 +211,7 @@ const projectStudies = [
               <div class="home-organization">
                 <>
                   <h3>{item.organization}</h3>
-                  <p>{item.year} / Project experience</p>
+                  <p>{item.period}</p>
                 </>
               </div>
               <span class="home-timeline-dot" aria-hidden="true" />
@@ -326,21 +333,22 @@ const projectStudies = [
     <div class="home-project-caption">
       <ul class="home-tags" aria-label="Project disciplines">
         {
-          ["Web Applications", "Machine Learning", "CMS"].map((tag) => (
+          ["Learning platforms", "Marketplaces", "Internal tools"].map((tag) => (
             <li>{tag}</li>
           ))
         }
       </ul><a class="home-project-heading" href="/projects"
-        ><h3>Research &amp; Community Platforms</h3><span
+        ><h3>Learning platforms &amp; product systems</h3><span
           class="home-small-arrow"
           ><ArrowUpRight size={20} aria-hidden="true" /></span
         ></a
       ><p>
-        Connecting research models to web applications, and helping communities
-        access the information they need.
+        A learning platform with paid enrollment, an e-learning app that runs on
+        web and mobile, and a company site built for motion without the weight.
       </p><small
-        >Illustrative interface studies inspired by my work with Setsom
-        Institute and SNWO.</small
+        >Screenshots of the live SPI Learn, Arday Kaaliye and Xalside Solutions
+        sites. Every card on the projects page links to its live site or
+        repository.</small
       >
     </div>
   </section>
@@ -351,13 +359,13 @@ const projectStudies = [
   >
     <div class="home-testimonial-heading">
       <h2 id="testimonials-title">
-        Testimonials that<br />Speak to <em>My Results</em><img
+        How these<br />systems are <em>built</em><img
           src={testimonialRays}
           alt=""
           width="65"
           height="65"
         />
-      </h2><p>Feedback from the people behind the projects.</p>
+      </h2><p>Notes from the platforms, not client quotes.</p>
     </div><img
       class="home-testimonial-star"
       src={testimonialStar}
@@ -371,21 +379,21 @@ const projectStudies = [
       data-align="center"
       role="region"
       aria-roledescription="carousel"
-      aria-label="Client testimonials"
+      aria-label="Build notes from current projects"
     >
       <div class="home-quote-controls">
         <button
           type="button"
           class="home-circle-control"
           data-direction="previous"
-          aria-label="Previous testimonial"
+          aria-label="Previous note"
           aria-controls="quote-track"
           ><ArrowLeft size={18} aria-hidden="true" /></button
         ><button
           type="button"
           class="home-circle-control is-orange"
           data-direction="next"
-          aria-label="Next testimonial"
+          aria-label="Next note"
           aria-controls="quote-track"
           ><ArrowRight size={18} aria-hidden="true" /></button
         >
@@ -395,20 +403,20 @@ const projectStudies = [
         id="quote-track"
         data-track
         tabindex="0"
-        aria-label="Client feedback"
+        aria-label="Build notes"
       >
         {
-          endorsements.map((item, index) => (
+          buildNotes.map((item, index) => (
             <figure
               class="home-quote-card"
               data-slide
               role="group"
               aria-roledescription="slide"
-              aria-label={`${index + 1} of 3: ${item.author}`}
+              aria-label={`${index + 1} of ${buildNotes.length}: ${item.project}`}
             >
               <>
                 <Quote class="home-quote-mark" size={28} aria-hidden="true" />
-                <blockquote>{item.quote}</blockquote>
+                <blockquote>{item.note}</blockquote>
                 <figcaption>
                   <>
                     <span class="home-client-initial" aria-hidden="true">
@@ -416,8 +424,8 @@ const projectStudies = [
                     </span>
                     <span>
                       <>
-                        <strong>{item.author}</strong>
-                        <span>{item.role}</span>
+                        <strong>{item.project}</strong>
+                        <span>{item.topic}</span>
                       </>
                     </span>
                   </>

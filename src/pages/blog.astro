@@ -6,13 +6,13 @@ import BlogCard from "../components/cards/BlogCard.astro";
 const posts = (await getCollection("blog")).sort(
   (a, b) => b.data.date.getTime() - a.data.date.getTime(),
 );
-const filters = ["All", "Machine Learning", "Web Development", "IT Operations"];
+const filters = ["All", "Machine Learning", "Web Development"];
 ---
 
 <StudioLayout
   current="blog"
   title="Journal — Heidar Abdi"
-  description="Notes on building web applications, integrating machine learning, and keeping systems working."
+  description="Notes on building web applications, integrating machine learning, and shipping products."
 >
   <main id="main-content">
     <header class="studio-page-heading home-inset">
@@ -21,7 +21,7 @@ const filters = ["All", "Machine Learning", "Web Development", "IT Operations"];
       >
         <h1>Notes from<br /><em>the build.</em></h1><p>
           Ideas, lessons, and practical guides from working across web
-          development, machine learning, and IT.
+          development and machine learning.
         </p>
       </div>
     </header>

@@ -7,10 +7,10 @@ import {
   MapPin,
   CodeXml,
   Cpu,
-  Server,
+  Smartphone,
   GraduationCap,
-  Award,
   Github,
+  Download,
 } from "lucide-astro";
 import developer from "../assets/home/developer.png";
 import { experience } from "../data/home";
@@ -40,15 +40,10 @@ const skills = [
     ],
   },
   {
-    icon: Server,
-    title: "IT & systems",
-    text: "The dependable foundations behind everyday work.",
-    tools: [
-      "Technical support",
-      "System maintenance",
-      "Hardware troubleshooting",
-      "Automation",
-    ],
+    icon: Smartphone,
+    title: "Mobile development",
+    text: "Flutter and React Native apps that talk to the same backend as the web product.",
+    tools: ["Flutter", "React Native", "Dart", "REST APIs"],
   },
 ];
 const education = [
@@ -66,28 +61,6 @@ const education = [
     title: "Primary School",
     organization: "Hoyga Xamar School",
     years: "2009–2013",
-  },
-];
-const certificates = [
-  {
-    title: "Deep Learning Specialization",
-    organization: "DeepLearning.AI",
-    year: "2024",
-  },
-  {
-    title: "Full Stack Web Development Bootcamp",
-    organization: "Udemy",
-    year: "2023",
-  },
-  {
-    title: "Google IT Support Professional Certificate",
-    organization: "Coursera",
-    year: "2023",
-  },
-  {
-    title: "Advanced Python for Data Science",
-    organization: "DataCamp",
-    year: "2022",
   },
 ];
 ---
@@ -146,10 +119,11 @@ const certificates = [
           learning model into an accessible web experience, or solving the
           system problem that keeps a team from moving forward.
         </p><p>
-          My work has taken me across research at Setsom Institute, digital
-          communication for the Somali National Women Organization, and campus
-          IT support at Jamhuriya University. That range helps me see both the
-          interface and the infrastructure behind it.
+          My work has taken me across research and product builds at Setsom
+          Institute, digital communication for the Somali National Women
+          Organization, and a first role on the IT support desk at Jamhuriya
+          University. That range helps me see both the interface and the
+          infrastructure behind it.
         </p><a class="studio-text-link" href="/projects"
           >Explore my projects <ArrowUpRight size={18} aria-hidden="true" /></a>
       </div>
@@ -194,7 +168,7 @@ const certificates = [
           experience.map((item) => (
             <li>
               <>
-                <span class="studio-timeline-year">{item.year}</span>
+                <span class="studio-timeline-year">{item.period}</span>
                 <div>
                   <>
                     <h3>{item.role}</h3>
@@ -209,7 +183,7 @@ const certificates = [
       </ol>
     </section>
     <section
-      class="studio-background home-inset"
+      class="studio-background studio-background-single home-inset"
       aria-labelledby="background-title"
     >
       <div class="studio-education">
@@ -230,22 +204,6 @@ const certificates = [
             </div>
           ))
         }
-      </div><div class="studio-certificates">
-        <h2><Award size={26} aria-hidden="true" /> Continued learning</h2>{
-          certificates.map((item) => (
-            <div class="studio-background-row">
-              <>
-                <div>
-                  <>
-                    <h3>{item.title}</h3>
-                    <p>{item.organization}</p>
-                  </>
-                </div>
-                <span>{item.year}</span>
-              </>
-            </div>
-          ))
-        }
       </div>
     </section>
     <section class="studio-about-facts home-inset">
@@ -258,10 +216,18 @@ const certificates = [
         <div><dt>Somali</dt><dd>Native</dd></div><div>
           <dt>English</dt><dd>Fluent</dd>
         </div>
-      </dl><a
-        class="home-button home-button-outline"
-        href="mailto:xeydarcabdi3@gmail.com?subject=CV%20request"
-        >Request my CV <ArrowUpRight size={18} aria-hidden="true" /></a>
+      </dl><div class="studio-inline-actions">
+        <a
+          class="home-button home-button-outline"
+          href="/heidar-abdi-cv.pdf"
+          download="Heidar-Abdi-Ahmed-CV.pdf"
+          >Download CV <Download size={18} aria-hidden="true" /></a
+        ><a
+          class="studio-text-link"
+          href="mailto:xeydarcabdi3@gmail.com?subject=CV%20request"
+          >Request an updated copy</a
+        >
+      </div>
     </section>
     <StudioCTA title="What could we build together?" />
   </main>

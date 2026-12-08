@@ -2,65 +2,116 @@
   "name": "Heidar Abdi Ahmed",
   "title": "Full Stack Developer",
   "contact": {
-    "email": "heidar@example.com",
-    "github": "github.com/heidar",
-    "linkedin": "linkedin.com/in/heidar",
-    "location": "Global"
+    "email": "xeydarcabdi3@gmail.com",
+    "github": "github.com/Heidarabdi",
+    "website": "https://heidar-dev.pages.dev/",
+    "location": "Mogadishu, Somalia"
   },
-  "summary": "Full Stack Developer focused on building high-performance digital infrastructure. Specializing in modern web architecture, scalable backend systems, and crafting responsive, accessible user interfaces.",
+  "summary": "Full stack developer building production web platforms and the machine learning inside them: learning systems, marketplaces and internal tooling in TypeScript, with Python models shipped as usable applications and Flutter or React Native for the mobile side.",
   "services": [
     {
       "title": "Full Stack Development",
-      "description": "End-to-end application development using modern frameworks like Astro, Next.js, and React combined with robust backends."
+      "description": "End-to-end product builds with TypeScript, React/TanStack Start, Fastify or Hono, and PostgreSQL."
     },
     {
-      "title": "System Architecture",
-      "description": "Designing scalable, maintainable, and efficient system architectures optimized for performance and growth."
+      "title": "Learning Platforms",
+      "description": "Course catalogues, enrollments, paid access, lesson playback and progress tracking."
     },
     {
-      "title": "UI/UX Engineering",
-      "description": "Translating design concepts into pixel-perfect, interactive, and accessible web experiences."
+      "title": "Mobile Apps",
+      "description": "Flutter and React Native apps that share the same backend, data and access rules as the web product."
     },
     {
-      "title": "Performance Optimization",
-      "description": "Auditing and optimizing application performance to ensure lightning-fast load times and smooth interactions."
+      "title": "Motion and Interface Work",
+      "description": "Accessible, motion-led marketing sites in Astro with GSAP, built to stay fast and respect reduced motion."
     }
   ],
   "technicalInventory": {
-    "Languages": ["TypeScript", "JavaScript", "Python", "SQL", "HTML/CSS"],
-    "Frameworks": ["Astro", "React", "Next.js", "Express", "Tailwind CSS"],
-    "Tools": ["Git", "Docker", "Bun", "PostgreSQL", "Figma", "VS Code"]
+    "Languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Dart",
+      "SQL",
+      "PHP"
+    ],
+    "Frameworks": [
+      "TanStack Start",
+      "React",
+      "Astro",
+      "Fastify",
+      "Hono",
+      "Flutter",
+      "React Native"
+    ],
+    "Tools": [
+      "Convex",
+      "PostgreSQL",
+      "Drizzle",
+      "Cloudflare Workers",
+      "Better Auth",
+      "Bun",
+      "Git"
+    ]
   },
   "selectedWorks": [
     {
-      "name": "Tensor Hubble",
-      "description": "A high-performance analytics dashboard built with Astro and Tailwind v4. Features real-time data visualization and deep dark mode aesthetics.",
-      "technologies": ["Astro", "Tailwind v4", "Bun", "Recharts"],
-      "link": "#"
+      "name": "SPI Learn",
+      "description": "Learning platform for the Somali Polytechnic Institute: published course revisions, free and paid enrollment, lesson playback and admin publication.",
+      "technologies": [
+        "TanStack Start",
+        "Convex",
+        "Better Auth",
+        "Cloudflare Workers",
+        "Bunny Stream"
+      ],
+      "link": "https://preview.spielearning.com"
     },
     {
-      "name": "Nexus Commerce",
-      "description": "Scalable headless e-commerce platform with Stripe integration, inventory management, and high-performance checkout flow.",
-      "technologies": ["Next.js", "PostgreSQL", "Stripe", "Redis"],
-      "link": "#"
+      "name": "Arday Kaaliye",
+      "description": "Somali-first e-learning platform with a student web app, a Flutter app and an owner dashboard for courses, payments and analytics.",
+      "technologies": [
+        "TypeScript",
+        "Flutter",
+        "React",
+        "PostgreSQL"
+      ],
+      "link": "https://ardaykaaliye.com"
     },
     {
-      "name": "Orbit Design System",
-      "description": "A comprehensive React component library focusing on accessibility and developer experience, published as an NPM package.",
-      "technologies": ["React", "TypeScript", "Storybook", "Rollup"],
-      "link": "#"
+      "name": "Raad — SMPMS",
+      "description": "Multimedia production management for teams that review, revise, approve and deliver media assets.",
+      "technologies": [
+        "React",
+        "Fastify",
+        "PostgreSQL",
+        "Cloudflare R2",
+        "Bun"
+      ],
+      "link": "https://github.com/Heidarabdi"
+    },
+    {
+      "name": "Xalside Solutions",
+      "description": "Company website for a network infrastructure and software firm, built as a motion-led Astro site.",
+      "technologies": [
+        "Astro",
+        "Tailwind CSS",
+        "GSAP",
+        "Lenis"
+      ],
+      "link": "https://xalsidesolutions.com"
     }
   ],
-  "endorsements": [
+  "buildNotes": [
     {
-      "author": "Sarah Lin",
-      "role": "CTO @ TechFlow",
-      "quote": "Heidar transformed our legacy codebase into a modern, high-performance application. His attention to detail is unmatched."
+      "project": "SPI Learn",
+      "topic": "Publication model",
+      "note": "Published course revisions are immutable, so the catalogue reads a validated snapshot while drafts stay private."
     },
     {
-      "author": "James Chen",
-      "role": "Product Manager @ StartUpper",
-      "quote": "An exceptional engineer who understands both the technical and business requirements. Delivered ahead of schedule."
+      "project": "Raad — SMPMS",
+      "topic": "Review workflow",
+      "note": "Every asset has a version and every state change is checked against role permissions."
     }
   ]
 }

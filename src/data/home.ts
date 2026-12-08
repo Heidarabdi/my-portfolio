@@ -1,48 +1,65 @@
 export const experience = [
   {
-    organization: "Setsom Institute",
-    year: 2024,
-    role: "Machine Learning Engineer",
+    organization: "Setsom Institute for Robotics Engineering and Technology",
+    period: "2024 – Present",
+    role: "Full Stack Developer (freelance)",
     description:
-      "Developed models and connected them to web-based applications.",
+      "Builds web applications and the machine learning behind them: interfaces and APIs on the web side, Python models shipped as usable products.",
   },
   {
-    organization: "Somali National Women Organization",
-    year: 2024,
-    role: "Web Developer",
+    organization: "Somali National Women Organization (SNWO)",
+    period: "Jan 2024 – Jan 2025",
+    role: "Web Developer (freelance)",
     description:
-      "Built an accessible, responsive portal and a manageable content system.",
+      "Built and maintained the organisation's official website, made it responsive and accessible, and supported day-to-day IT operations.",
   },
   {
-    organization: "Jamhuriya University",
-    year: 2023,
-    role: "IT & Systems Support",
+    organization: "Jamhuriya University of Science & Technology (JUST)",
+    period: "Jan 2023 – Jul 2023",
+    role: "IT Support Specialist",
     description:
-      "Supported campus labs, software installation, troubleshooting, and infrastructure.",
+      "Helped students one to one with everyday problems: replacing keyboards and batteries, reinstalling Windows, and getting Office and antivirus working again.",
   },
 ];
 
-export const endorsements = [
+// Notes taken from the projects themselves (READMEs and shipped code), not
+// client quotes. Replace an entry the moment a real testimonial exists.
+export const buildNotes = [
   {
-    quote:
-      "Heidar's ability to translate complex machine learning concepts into functional web interfaces was invaluable to our research team.",
-    author: "Dr. A. Mohamed",
-    role: "Director of Research / Setsom Institute",
-    initial: "M",
+    note: "Published course revisions are immutable, so the public catalogue always reads a validated snapshot while drafts stay private.",
+    project: "SPI Learn",
+    topic: "Publication model",
+    initial: "S",
   },
   {
-    quote:
-      "The new portal Heidar built for SNWO is not only visually professional but incredibly easy for our team to manage.",
-    author: "Fadumo Ali",
-    role: "Project Coordinator / SNWO",
-    initial: "F",
+    note: "Every asset has a version, every version has a state, and every state change is checked against role permissions instead of assumed.",
+    project: "Raad \u2014 SMPMS",
+    topic: "Review workflow",
+    initial: "R",
   },
   {
-    quote:
-      "Reliable, knowledgeable, and calm under pressure. Heidar played a key role in maintaining our campus infrastructure during a critical upgrade period.",
-    author: "Head of IT",
-    role: "Jamhuriya University",
-    initial: "J",
+    note: "One owner, one catalogue. Students keep their progress across web and mobile, and the dashboard decides what unlocks.",
+    project: "Arday Kaaliye",
+    topic: "Access rules",
+    initial: "A",
+  },
+  {
+    note: "Five models read the same eye image, and the answer arrives with confidence scores next to a plain-language reading.",
+    project: "Cataract.AI",
+    topic: "Model comparison",
+    initial: "C",
+  },
+  {
+    note: "A churn score is only useful beside the customer record, so the model sits next to role-scoped dashboards and server-side filtering.",
+    project: "RetainPro",
+    topic: "Prediction to action",
+    initial: "R",
+  },
+  {
+    note: "Motion is part of how an Astro page is structured here, not a layer bolted on after the layout is finished.",
+    project: "Xalside Solutions",
+    topic: "Motion-led build",
+    initial: "X",
   },
 ];
 

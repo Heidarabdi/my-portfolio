@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="JobSecure">
+  <rect width="1200" height="800" fill="#f3f3f3"/>
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#e5ded8" stroke-width="4"/>
+  <text x="600" y="400" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="72" font-weight="600" fill="#29282b"><tspan x="600" y="400">JobSecure</tspan></text>
+  <rect x="540" y="637" width="120" height="6" fill="#ff4d16"/>
+</svg>

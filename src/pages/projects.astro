@@ -16,10 +16,38 @@ import {
 import research from "../assets/home/research.png";
 import community from "../assets/home/community.png";
 import workspace from "../assets/home/workspace.jpg";
+import blogAccessibility from "../assets/home/blog-accessibility.jpg";
+import spiLearn from "../assets/projects/spi-learn.jpg";
+import ardayKaaliye from "../assets/projects/arday-kaaliye.jpg";
+import xalsideSolutions from "../assets/projects/xalside-solutions.jpg";
 const media = {
-  "ml-integration-platform": { source: research, note: "Interface study" },
-  "snwo-official-portal": { source: community, note: "Interface study" },
-  "campus-it-infrastructure": { source: workspace, note: "Context photograph" },
+  "spi-learn": { source: spiLearn, note: "Live site screenshot" },
+  "arday-kaaliye": { source: ardayKaaliye, note: "Live site screenshot" },
+  "xalside-solutions": {
+    source: xalsideSolutions,
+    note: "Live site screenshot",
+  },
+  "smpms-raad": { source: research, note: "Interface study" },
+  "laxiriir-expert": { source: community, note: "Interface study" },
+  "smart-agricultural-marketplace": {
+    source: workspace,
+    note: "Context photograph",
+  },
+  "content-moderation-system": {
+    source: blogAccessibility,
+    note: "Context photograph",
+  },
+};
+const noVisualNotes: Record<string, string> = {
+  "student-performance": "Private repository",
+  "high-school-student-score": "Private repository",
+  "cataract-ai": "Private repository",
+  retainpro: "Private repository",
+  "ai-job-recommendation": "Private repository",
+  jobsecure: "Private repository",
+  "ai-grading-platform": "Private repository",
+  "sign-language-dictionary": "Private repository",
+  "election-management-api": "Private repository",
 };
 const entries = (await getCollection("projects"))
   .map(toProjectData)
@@ -27,7 +55,11 @@ const entries = (await getCollection("projects"))
 const projects = await Promise.all(
   entries.map(async (project) => {
     const visual = media[project.id as keyof typeof media];
-    if (!visual) return { ...project, imageNote: "Project illustration" };
+    if (!visual)
+      return {
+        ...project,
+        imageNote: noVisualNotes[project.id] ?? "Project illustration",
+      };
     const image = await getImage({
       src: visual.source,
       width: 1200,
@@ -45,15 +77,13 @@ const filters = [
   { key: "All", label: "All projects" },
   { key: "Web Development", label: "Web development" },
   { key: "Machine Learning", label: "Machine learning" },
-  { key: "IT Support", label: "IT & systems" },
-  { key: "Other", label: "Other" },
 ];
 ---
 
 <StudioLayout
   current="projects"
   title="Projects — Heidar Abdi"
-  description="Explore my work in web development, machine learning, and IT systems, from research platforms to community portals."
+  description="Learning platforms, marketplaces and internal tools I have designed and built, with live links and source where the repository is public."
 >
   <project-archive
     data-projects={JSON.stringify(projects)}
@@ -65,9 +95,10 @@ const filters = [
           ><ArrowLeft size={16} aria-hidden="true" /> Back to home</a
         >
         <div class="studio-heading-row">
-          <h1>Thoughtful work.<br /><em>Practical impact.</em></h1><p>
-            Web experiences, intelligent tools, and dependable systems. A closer
-            look at what I build and how I approach it.
+          <h1>Shipped work.<br /><em>Real systems.</em></h1><p>
+            Learning platforms, marketplaces, and the internal tools a team needs
+            to actually ship. Live links where they exist, source where it is
+            public.
           </p>
         </div>
       </header>

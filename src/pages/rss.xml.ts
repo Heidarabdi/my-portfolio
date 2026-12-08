@@ -13,7 +13,7 @@ export const GET: APIRoute = async ({ site }) => {
   return rss({
     title: "Heidar Dev Blog",
     description:
-      "Insights on Machine Learning, Web Development, and IT Operations",
+      "Insights on Machine Learning and Web Development",
     site: site?.toString() || "https://heidarabdi.dev",
     items: sortedBlog.map((post) => ({
       title: post.data.title,

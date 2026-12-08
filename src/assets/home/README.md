@@ -6,6 +6,7 @@ The approved Wonder reference is implemented by `src/components/home/Homepage.as
 
 - `developer.png`: original generated illustration from `design-assets/studio-developer-illustration-v1.png`. This is an illustration, not a photograph or verified likeness of Heidar.
 - `research.png` and `community.png`: original generated mockups from `design-assets/reference-*-mockup-v1.png`. Prompt notes are in `design-assets/reference-mockups-v1.md`. These are interface studies, not screenshots of shipped client projects.
+- `web-study.jpg`, `ml-study.jpg` and `mobile-app-study.jpg`: generated mockups for the services row (a laptop dashboard study, a monitor analytics study, and a phone app study). They are illustrative interface studies, not screenshots, and are labelled as studies in the alt text and in the projects page footnote.
 - `blog-ai.jpg`: https://images.unsplash.com/photo-1498050108023-c5249f4df085
 - `blog-accessibility.jpg`: https://images.unsplash.com/photo-1516321318423-f06f85e504b3
 - `workspace.jpg`: https://images.unsplash.com/photo-1519389950473-47ba0277781c

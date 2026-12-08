@@ -995,6 +995,9 @@ html:has(.studio-project-dialog[open]) {
   gap: 64px;
   padding-block: 0 64px;
 }
+.studio-background-single {
+  grid-template-columns: minmax(0, 1fr);
+}
 .home-page .studio-background h2 {
   display: flex;
   gap: 12px;
