@@ -15,10 +15,9 @@ import { experience, buildNotes, email } from "../../data/home";
 import developer from "../../assets/home/developer.png";
 import mlStudy from "../../assets/home/ml-study.jpg";
 import workspace from "../../assets/home/workspace.jpg";
+import blogHero from "../../assets/blog/building-the-2026-projects.jpg";
 import webStudy from "../../assets/home/web-study.jpg";
 import mobileAppStudy from "../../assets/home/mobile-app-study.jpg";
-import blogAI from "../../assets/home/blog-ai.jpg";
-import blogAccessibility from "../../assets/home/blog-accessibility.jpg";
 import spiLearn from "../../assets/projects/spi-learn.jpg";
 import ardayKaaliye from "../../assets/projects/arday-kaaliye.jpg";
 import xalsideSolutions from "../../assets/projects/xalside-solutions.jpg";
@@ -48,21 +47,9 @@ const services = [
   },
 ];
 const journalDisplay = {
-  "publishing-as-revisions": {
-    title: "Publishing as Revisions, Not Edits",
-    image: spiLearn,
-  },
-  "review-states-beat-chat-threads": {
-    title: "Review States Beat Chat Threads",
-    image: workspace,
-  },
-  "ai-integration": {
-    title: "Bridging AI Models and Modern Web Apps",
-    image: blogAI,
-  },
-  "web-accessibility": {
-    title: "Building More Accessible Public Portals",
-    image: blogAccessibility,
+  "building-the-2026-projects": {
+    title: "How the 2026 projects were actually built",
+    image: blogHero,
   },
 };
 const posts = (await getCollection("blog"))

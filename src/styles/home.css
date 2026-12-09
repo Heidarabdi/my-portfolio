@@ -880,6 +880,10 @@ home-carousel {
 .home-journal-card {
   min-width: 0;
 }
+.home-journal-card:only-child {
+  grid-column: 1 / -1;
+  max-width: 780px;
+}
 .home-journal-image {
   position: relative;
   display: block;

@@ -11,10 +11,7 @@ test("all expected static routes are generated", async () => {
     "404.html",
     "about/index.html",
     "blog/index.html",
-    "blog/ai-integration/index.html",
-    "blog/publishing-as-revisions/index.html",
-    "blog/review-states-beat-chat-threads/index.html",
-    "blog/web-accessibility/index.html",
+    "blog/building-the-2026-projects/index.html",
     "contact/index.html",
     "projects/index.html",
     "rss.xml",
@@ -30,8 +27,5 @@ test("all expected static routes are generated", async () => {
 test("the generated RSS feed contains the blog entries", async () => {
   const rss = await readFile(join(dist, "rss.xml"), "utf8");
 
-  assert.match(rss, /ai-integration/);
-  assert.match(rss, /publishing-as-revisions/);
-  assert.match(rss, /review-states-beat-chat-threads/);
-  assert.match(rss, /web-accessibility/);
+  assert.match(rss, /building-the-2026-projects/);
 });
