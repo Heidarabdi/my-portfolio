@@ -21,7 +21,7 @@ category: "Machine Learning"
 featured: false
 order: 12
 status: "completed"
-year: 2026
+year: 2025
 ---
 
 The prediction is the easy part. The hard part is what a student does thirty seconds later, so the recommendation hands off directly into a job search for the roles it just named.

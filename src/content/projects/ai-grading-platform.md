@@ -16,12 +16,14 @@ features:
   - Separate dashboards for teachers, students and admins
   - Admin oversight of users, disputes and assessment statistics
 imageUrl: "/images/portfolio/ai-grading-platform.svg"
-gallery: []
+gallery:
+  - "/images/portfolio/ai-grading-dashboard.jpg"
+  - "/images/portfolio/ai-grading-assessments.jpg"
 category: "Machine Learning"
 featured: false
-order: 14
+order: 8
 status: "completed"
-year: 2026
+year: 2025
 ---
 
 Automated grading is only acceptable if it can be argued with. That constraint shaped the build more than the model did.

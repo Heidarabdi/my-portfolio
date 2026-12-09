@@ -7,6 +7,21 @@ interface Props {
   wide?: boolean;
 }
 const { project, featured = false, wide = false } = Astro.props;
+
+// Same string -> same tint, so a technology keeps its colour across cards and modals.
+const tint = (value: string) => {
+  let hash = 0;
+  for (const char of value) hash = (hash * 31 + char.charCodeAt(0)) % 6;
+  return `tint-${hash}`;
+};
+const note = project.imageNote ?? "";
+const noteKind = /live site/i.test(note)
+  ? "is-live"
+  : /app screenshot/i.test(note)
+    ? "is-app"
+    : /private/i.test(note)
+      ? "is-private"
+      : "is-study";
 ---
 
 <article
@@ -25,7 +40,9 @@ const { project, featured = false, wide = false } = Astro.props;
       width="1200"
       height="800"
       loading={featured ? "eager" : "lazy"}
-    /><span class="studio-visual-label">{project.imageNote}</span><span
+    /><span class:list={["studio-visual-label", noteKind]}
+      >{project.imageNote}</span
+    ><span
       class="studio-project-arrow"
       ><ArrowUpRight size={27} aria-hidden="true" /></span
     >
@@ -43,7 +60,7 @@ const { project, featured = false, wide = false } = Astro.props;
       class="studio-tech-tags"
       aria-label="Technologies"
     >
-      {project.technologies.slice(0, 3).map((tech) => <li>{tech}</li>)}
+      {project.technologies.slice(0, 3).map((tech) => <li class={tint(tech)}>{tech}</li>)}
     </ul><span class="studio-project-open"
       >View project <ArrowUpRight size={17} aria-hidden="true" /></span
     >

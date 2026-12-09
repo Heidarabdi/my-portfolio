@@ -16,7 +16,10 @@ features:
   - Shared Zod contracts across API, web and mobile
   - Embedded PostgreSQL integration tests in CI
 githubUrl: "https://github.com/Heidarabdi/laxiriir_expert_monorepo"
-gallery: []
+gallery:
+  - "/images/portfolio/laxiriir-experts.jpg"
+  - "/images/portfolio/laxiriir-dashboard.jpg"
+  - "/images/portfolio/laxiriir-sessions.jpg"
 category: "Web Development"
 featured: false
 order: 5

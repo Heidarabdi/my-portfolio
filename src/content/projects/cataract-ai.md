@@ -20,7 +20,7 @@ category: "Machine Learning"
 featured: false
 order: 10
 status: "completed"
-year: 2026
+year: 2025
 ---
 
 A single model giving a single probability is not much help to someone making a referral decision. Cataract.AI puts the models next to each other and makes disagreement visible.

@@ -528,6 +528,26 @@ journal-filter {
   font-size: 11px;
   border: 1px solid var(--home-line);
 }
+.studio-visual-label.is-live {
+  background: #e2f3ef;
+  border-color: #bfe0d6;
+  color: #0d6357;
+}
+.studio-visual-label.is-app {
+  background: #e4effc;
+  border-color: #c6d9f5;
+  color: #17498c;
+}
+.studio-visual-label.is-private {
+  background: #ece9ff;
+  border-color: #d6cff5;
+  color: #443a94;
+}
+.studio-visual-label.is-study {
+  background: #fff2d6;
+  border-color: #f0dfb6;
+  color: #7d5200;
+}
 .studio-project-arrow {
   position: absolute;
   bottom: 16px;
@@ -582,6 +602,30 @@ journal-filter {
   border-radius: 999px;
   font-size: 12px;
   line-height: 1.5;
+}
+.studio-tech-tags :is(li, span).tint-0 {
+  background: #ffebe2;
+  color: #a8360f;
+}
+.studio-tech-tags :is(li, span).tint-1 {
+  background: #e2f3ef;
+  color: #0d6357;
+}
+.studio-tech-tags :is(li, span).tint-2 {
+  background: #e8e9fb;
+  color: #37368f;
+}
+.studio-tech-tags :is(li, span).tint-3 {
+  background: #fff2d6;
+  color: #7d5200;
+}
+.studio-tech-tags :is(li, span).tint-4 {
+  background: #e4effc;
+  color: #17498c;
+}
+.studio-tech-tags :is(li, span).tint-5 {
+  background: #f8e7f5;
+  color: #75296d;
 }
 .studio-project-open {
   display: inline-flex;

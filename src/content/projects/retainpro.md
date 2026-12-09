@@ -22,7 +22,7 @@ category: "Machine Learning"
 featured: false
 order: 11
 status: "completed"
-year: 2026
+year: 2025
 ---
 
 Churn work is only useful if someone can act on it. RetainPro keeps the model close to the records that produced it: every prediction is stored, attributable and filterable.

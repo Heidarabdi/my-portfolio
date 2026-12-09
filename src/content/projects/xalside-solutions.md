@@ -19,7 +19,7 @@ category: "Web Development"
 featured: true
 order: 3
 status: "completed"
-year: 2025
+year: 2026
 ---
 
 A company site for a firm selling network infrastructure, software and support, built around the idea of precision systems in motion.

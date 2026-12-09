@@ -21,7 +21,7 @@ category: "Web Development"
 featured: false
 order: 16
 status: "completed"
-year: 2026
+year: 2024
 ---
 
 Elections are the least forgiving CRUD app there is: every write has to be attributable and every read has to be trustworthy. So the security work came first.

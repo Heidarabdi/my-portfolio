@@ -15,7 +15,11 @@ features:
   - Upload limits and predictable browser download behaviour
   - Background worker for media processing
   - Docker-free local stack against an isolated database branch
-gallery: []
+gallery:
+  - "/images/portfolio/raad-projects.jpg"
+  - "/images/portfolio/raad-project-detail.jpg"
+  - "/images/portfolio/raad-asset-versions.jpg"
+  - "/images/portfolio/raad-dashboard.jpg"
 category: "Web Development"
 featured: false
 order: 4

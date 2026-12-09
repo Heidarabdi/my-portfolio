@@ -17,7 +17,7 @@ features:
 gallery: []
 category: "Machine Learning"
 featured: false
-order: 7
+order: 17
 status: "in-progress"
 year: 2026
 ---

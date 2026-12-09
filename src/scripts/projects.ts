@@ -1,4 +1,12 @@
 import type { ProjectData } from "../types/project";
+
+// Same string -> same tint as the cards, so a technology keeps its colour.
+const techTint = (value: string) => {
+  let hash = 0;
+  for (const char of value) hash = (hash * 31 + char.charCodeAt(0)) % 6;
+  return `tint-${hash}`;
+};
+
 class ProjectArchive extends HTMLElement {
   private events?: AbortController;
   connectedCallback() {
@@ -51,6 +59,7 @@ class ProjectArchive extends HTMLElement {
         ...project.technologies.map((text) => {
           const el = document.createElement("span");
           el.textContent = text;
+          el.className = techTint(text);
           return el;
         }),
       );

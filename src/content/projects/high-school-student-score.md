@@ -19,7 +19,7 @@ category: "Machine Learning"
 featured: false
 order: 9
 status: "completed"
-year: 2026
+year: 2025
 ---
 
 Built for a local context: the questions a Somali secondary school can actually answer with its own data, rather than a benchmark dataset from somewhere else.

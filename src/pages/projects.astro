@@ -4,6 +4,7 @@ import StudioCTA from "../components/studio/StudioCTA.astro";
 import ProjectCard from "../components/cards/ProjectCard.astro";
 import { getCollection } from "astro:content";
 import { getImage } from "astro:assets";
+import type { ImageMetadata } from "astro";
 import { toProjectData } from "../types/project";
 import {
   X,
@@ -13,26 +14,28 @@ import {
   Github,
   Check,
 } from "lucide-astro";
-import research from "../assets/home/research.png";
-import community from "../assets/home/community.png";
-import workspace from "../assets/home/workspace.jpg";
 import blogAccessibility from "../assets/home/blog-accessibility.jpg";
 import spiLearn from "../assets/projects/spi-learn.jpg";
 import ardayKaaliye from "../assets/projects/arday-kaaliye.jpg";
 import xalsideSolutions from "../assets/projects/xalside-solutions.jpg";
-const media = {
+import smartAgriculturalMarketplace from "../assets/projects/smart-agricultural-marketplace.jpg";
+import smpmsRaad from "../assets/projects/smpms-raad.jpg";
+import aiGradingPlatform from "../assets/projects/ai-grading-platform.jpg";
+import laxiriirExpert from "../assets/projects/laxiriir-expert.jpg";
+const media: Record<string, { source: ImageMetadata; note: string }> = {
   "spi-learn": { source: spiLearn, note: "Live site screenshot" },
   "arday-kaaliye": { source: ardayKaaliye, note: "Live site screenshot" },
   "xalside-solutions": {
     source: xalsideSolutions,
     note: "Live site screenshot",
   },
-  "smpms-raad": { source: research, note: "Interface study" },
-  "laxiriir-expert": { source: community, note: "Interface study" },
   "smart-agricultural-marketplace": {
-    source: workspace,
-    note: "Context photograph",
+    source: smartAgriculturalMarketplace,
+    note: "Screenshots from the mobile app",
   },
+  "smpms-raad": { source: smpmsRaad, note: "App screenshot" },
+  "ai-grading-platform": { source: aiGradingPlatform, note: "App screenshot" },
+  "laxiriir-expert": { source: laxiriirExpert, note: "App screenshot" },
   "content-moderation-system": {
     source: blogAccessibility,
     note: "Context photograph",
@@ -54,7 +57,7 @@ const entries = (await getCollection("projects"))
   .sort((a, b) => a.order - b.order);
 const projects = await Promise.all(
   entries.map(async (project) => {
-    const visual = media[project.id as keyof typeof media];
+    const visual = media[project.id];
     if (!visual)
       return {
         ...project,
@@ -68,7 +71,8 @@ const projects = await Promise.all(
     return {
       ...project,
       imageUrl: image.src,
-      gallery: [image.src],
+      // Hand-written galleries win over the single card image.
+      gallery: project.gallery.length ? project.gallery : [image.src],
       imageNote: visual.note,
     };
   }),

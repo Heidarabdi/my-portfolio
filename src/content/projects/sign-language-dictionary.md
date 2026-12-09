@@ -22,7 +22,7 @@ category: "Web Development"
 featured: false
 order: 15
 status: "completed"
-year: 2026
+year: 2025
 ---
 
 A dictionary is only as good as its media, and media is what usually makes these projects expensive. The architecture here is deliberately built to stay inside Cloudflare's cheaper tiers.
